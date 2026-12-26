@@ -1,6 +1,6 @@
 """Funniest One-Line World Prediction for 2030 — make.fun entry.
 
-Writes one funny one-line prediction for 2030 to entry.txt.
+Writes the one-line 2030 prediction to entry.txt.
 """
 import os
 
